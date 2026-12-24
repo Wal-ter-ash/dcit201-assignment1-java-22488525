@@ -79,6 +79,6 @@ public class WalletTest {
         // Test zero deposit
         System.out.println("\nZERO DEPOSIT TEST:");
         System.out.println("Deposit of zero: " + wallet2.deposit(0.00));
-        
+
     }
 }
