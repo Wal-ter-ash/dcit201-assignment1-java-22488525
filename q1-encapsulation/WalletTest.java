@@ -80,5 +80,10 @@ public class WalletTest {
         System.out.println("\nZERO DEPOSIT TEST:");
         System.out.println("Deposit of zero: " + wallet2.deposit(0.00));
 
+        // Print both wallets at the end
+        System.out.println("\nFINAL WALLET INFORMATION:");
+        System.out.println(wallet1);
+        System.out.println(wallet2);
+
     }
 }
